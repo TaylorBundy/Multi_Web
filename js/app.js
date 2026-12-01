@@ -11,9 +11,9 @@ let API_BASE = window.API_BASE || null;
 let ACTIVE_API_BASE = API_BASE;
 
 const SERVIDORES = [
+  "https://multi-web-6x4b.onrender.com",
   "https://multi-web-uf1z.onrender.com",
   "https://taylorbundy.pythonanywhere.com",
-  "https://multi-web-6x4b.onrender.com",
 ];
 
 async function comprobarServidor(servidor) {
