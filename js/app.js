@@ -2633,6 +2633,7 @@ function mostrarDescarga(url, nombre) {
     url.includes("manyvids") ||
     url.includes("viidoos") ||
     url.includes("ahcdn") ||
+    url.includes("leakgallery") ||
     url.includes("media.redgifs.com")
   ) {
     mostrarPreviewBackend(url, nombre);
@@ -2688,6 +2689,7 @@ function mostrarDescarga(url, nombre) {
         if (
           url.includes("el2.phncdn.com") ||
           url.includes("downixcdn") ||
+          url.includes("leakgallery") ||
           url.includes("xgroovy")
         ) {
           await descargarVideoConOpciones(url, `${nombre}.mp4`);
