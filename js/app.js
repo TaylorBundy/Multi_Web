@@ -2548,6 +2548,8 @@ function mostrarDescarga(url, nombre) {
   let linkkk;
   if (url.includes("redgifs.com")) {
     logo = "https://www.redgifs.com/static/logo-full-red-C9X7m0yF.svg";
+  } else if (url.includes("leakgallery.com")) {
+    logo = "https://leakgallery.com/icons/android-chrome-192x192.png"
     //nombreFinal = url.split("/").pop().replace(".mp4", "");
   } else if (url.includes("porn4fans.com/get_file")) {
     logo = "https://www.porn4fans.com/static/images/logo-hover.svg";
@@ -3460,6 +3462,8 @@ function procesarBusqueda() {
     nombreFinal = url.split("/").pop().replace(".mp4", "");
     nombreArchivo.value = nombreFinal;
     //backgroundColor = `#0f0f0fbd`;
+  } else if (url.includes("leakgallery.com")) {
+    logo = "https://leakgallery.com/icons/android-chrome-192x192.png"
   } else if (url.includes("porn4fans.com/get_file")) {
     logo = "https://www.porn4fans.com/static/images/logo-hover.svg";
     //backgroundColor = `#131313`;
