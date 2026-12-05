@@ -2551,6 +2551,9 @@ function mostrarDescarga(url, nombre) {
   } else if (url.includes("leakgallery.com")) {
     logo = "https://leakgallery.com/icons/android-chrome-192x192.png"
     //nombreFinal = url.split("/").pop().replace(".mp4", "");
+  } else if (url.includes("xmilf.com")) {
+    logo = "https://xmilf.com/static/images/logo.svg"
+    //nombreFinal = url.split("/").pop().replace(".mp4", "");
   } else if (url.includes("porn4fans.com/get_file")) {
     logo = "https://www.porn4fans.com/static/images/logo-hover.svg";
     // (async () => {
@@ -2636,6 +2639,7 @@ function mostrarDescarga(url, nombre) {
     url.includes("viidoos") ||
     url.includes("ahcdn") ||
     url.includes("leakgallery") ||
+    url.includes("xmilf") ||
     url.includes("media.redgifs.com")
   ) {
     mostrarPreviewBackend(url, nombre);
