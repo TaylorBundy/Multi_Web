@@ -2551,6 +2551,8 @@ function mostrarDescarga(url, nombre) {
   } else if (url.includes("leakgallery.com")) {
     logo = "https://leakgallery.com/icons/android-chrome-192x192.png"
     //nombreFinal = url.split("/").pop().replace(".mp4", "");
+  } else if (url.includes("pornhat.com")) {
+    logo = "https://static.pornhat.com/static/images/logo.svg"
   } else if (url.includes("xmilf.com")) {
     logo = "https://xmilf.com/static/images/logo.svg"
     //nombreFinal = url.split("/").pop().replace(".mp4", "");
@@ -2640,6 +2642,7 @@ function mostrarDescarga(url, nombre) {
     url.includes("ahcdn") ||
     url.includes("leakgallery") ||
     url.includes("xmilf") ||
+    url.includes("pornhat") ||
     url.includes("media.redgifs.com")
   ) {
     mostrarPreviewBackend(url, nombre);
