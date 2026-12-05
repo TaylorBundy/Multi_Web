@@ -174,6 +174,8 @@ if (domain.includes("pornhub")) {
   logo = "https://static.xfree.com/f2b4b6843c32192e0cc14c4a869c2020.svg";
 } else if (domain.includes("leakgallery.com")) {
   logo = "https://leakgallery.com/icons/android-chrome-192x192.png"
+} else if (domain.includes("pornhat.com")) {
+  logo = "https://static.pornhat.com/static/images/logo.svg"
 } else if (domain.includes("sx.cdn.live")) {
   logo = "https://staticp2.sxccdn.com/static/media/favicon.svg?v=1743638400000";
 } else if (domain.includes("redgifs")) {
